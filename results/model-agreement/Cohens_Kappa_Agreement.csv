@@ -1,0 +1,4 @@
+Model_1,Model_2,Cohen_Kappa
+RoBERTa_Latest,RoBERTa_Old,0.7682
+RoBERTa_Latest,XLM_RoBERTa,0.6167
+RoBERTa_Old,XLM_RoBERTa,0.5954
