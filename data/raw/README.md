@@ -1,1 +1,1 @@
-All Raw files.
+This folder contains the official translated transcripts of the Independence Day speeches from 2004 to 2025 by Indian Prime Ministers. All the files (pdfs) were downloaded from https://archive.pib.gov.in/archive2/
