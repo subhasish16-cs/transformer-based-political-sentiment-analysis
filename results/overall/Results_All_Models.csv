@@ -1,4 +1,0 @@
-Model,Accuracy,Macro_F1,Weighted_F1
-RoBERTa_Latest,0.5917,0.5681,0.6476
-RoBERTa_Old,0.5773,0.5607,0.6351
-XLM_RoBERTa,0.6467,0.5738,0.6869
