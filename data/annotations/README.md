@@ -1,1 +1,1 @@
-This folder contains the human labelled dataset of 3000 sentences.
+This folder contains the human labelled dataset of 3000 sentences (Labelled by Annotator 1) and the dataset of 1000 sentences (Labelled by Annotator 2 and 3) which was used to calculate the Inter-human agreement.
