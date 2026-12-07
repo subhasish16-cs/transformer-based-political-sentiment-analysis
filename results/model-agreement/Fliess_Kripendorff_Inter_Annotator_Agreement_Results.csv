@@ -1,0 +1,4 @@
+﻿Metric,Data,Value,Interpretation
+Fleiss' Kappa, (n=1000 complete cases),0.8878,[Almost perfect]
+Krippendorff's Alpha - nominal  ,"(n=1000, all data)",0.8878,[Reliable]
+Krippendorff's Alpha - ordinal  ,"(n=1000, all data)",0.9153,[Reliable]
